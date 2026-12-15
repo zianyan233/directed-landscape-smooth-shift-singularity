@@ -1,0 +1,28 @@
+Acquired /tmp/math-sprint-lean-build.lock (shared build wrapper)
+$ lake build
+ℹ [7407/7409] Built LandscapeShift (8.3s)
+info: LandscapeShift.lean:283:0: 'LandscapeShift.grid_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:284:0: 'LandscapeShift.normalize_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:285:0: 'LandscapeShift.sampling_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:286:0: 'LandscapeShift.row_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:287:0: 'LandscapeShift.slab_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:288:0: 'LandscapeShift.ae_noise_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:289:0: 'LandscapeShift.separate_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:290:0: 'LandscapeShift.split_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:291:0: 'LandscapeShift.barrier_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LandscapeShift.lean:292:0: 'LandscapeShift.variational_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7409 jobs).
+exit_status=0
+$ lake env lean -DwarningAsError=true LandscapeShift.lean
+'LandscapeShift.grid_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.normalize_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.sampling_singularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.row_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.slab_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.ae_noise_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.separate_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.split_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.barrier_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LandscapeShift.variational_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit_status=0
+PASS: 10 declarations; 0 placeholders; 0 errors; standard axioms only

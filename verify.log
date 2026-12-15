@@ -1,0 +1,36 @@
+Lane 40: local verification
+Source: Acta Mathematica 229 (2022), §14, Question 14.6, p. 282
+
+$ python3 verification/exact_checks.py
+Parabolic split identity and off-chord loss: 18225 exact cases
+Shrinking spatial width, geometric variance factor, signed signal: 80 grids
+Finite covariance block bounds: 129 widths, 3 slab counts each
+PASS: exact rational checks (not a numerical simulation of the landscape)
+exit_status=0
+
+$ python3 verification/check_lean.py
+Acquired /tmp/math-sprint-lean-build.lock (shared build wrapper)
+$ lake build
+exit_status=0
+$ lake env lean -DwarningAsError=true LandscapeShift.lean
+exit_status=0
+PASS: 10 declarations; 0 placeholders; 0 errors; standard axioms only
+
+$ latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex  [paper/]
+Output written on main.pdf (4 pages, 278995 bytes).
+exit_status=0
+
+$ swift verification/render_pdf.swift paper/main.pdf /tmp/lane40-pdf-contact.png
+Page 1: reopened, rendered, 2110 extracted characters
+Page 2: reopened, rendered, 2367 extracted characters
+Page 3: reopened, rendered, 2887 extracted characters
+Page 4: reopened, rendered, 2170 extracted characters
+exit_status=0
+All four pages visually inspected; no clipping or missing glyphs found.
+
+Corrections made during verification:
+- Tectonic exited 101 on its bundle TLS chain; switched to a verified download of TinyTeX.
+- Initial pdfLaTeX exited 1 for a missing T1 bitmap font; added Latin Modern and successfully rebuilt.
+- Initial Lean development and package builds exited 1; corrected expressions, finite-sum measurability, and module syntax; both final commands exited 0.
+
+PASS: 21 package roles reopened; no machine-local paths; no git remote

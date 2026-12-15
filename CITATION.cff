@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this research note, cite it and the Acta Mathematica source."
+title: "A smooth potential is detectable in the directed landscape"
+type: software
+authors:
+  - name: "Lane 40 research note"
+date-released: 2026-12-15
+version: 0.1.0
+license: MIT
+references:
+  - type: article
+    title: "The directed landscape"
+    authors:
+      - family-names: Dauvergne
+        given-names: Duncan
+      - family-names: Ortmann
+        given-names: Janosch
+      - family-names: "Virág"
+        given-names: "Bálint"
+    journal: "Acta Mathematica"
+    year: 2022
+    volume: 229
+    issue: 2
+    start: 201
+    end: 285
+    doi: 10.4310/ACTA.2022.v229.n2.a1

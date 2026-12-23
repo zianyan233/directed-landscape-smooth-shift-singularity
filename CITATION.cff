@@ -5,6 +5,8 @@ type: software
 authors:
   - name: "Lane 40 research note"
 date-released: 2026-12-15
+doi: "10.5281/zenodo.25554462"
+url: "https://doi.org/10.5281/zenodo.25554462"
 version: 0.1.0
 license: MIT
 references:

@@ -1,5 +1,7 @@
 # A smooth potential is detectable in the directed landscape
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25554462.svg)](https://doi.org/10.5281/zenodo.25554462)
+
 **Lane 40 · Acta Mathematica, Question 14.6.** The directed landscape and
 its shift by any nonzero smooth compactly supported spacetime potential are
 mutually singular. For the zero potential the density is 1. More strongly, a
